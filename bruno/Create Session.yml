@@ -1,0 +1,25 @@
+info:
+  name: Create Session
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{host}}/session"
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "jobDescription": "Senior TypeScript engineer building realtime voice apps...",
+        "resume": "10 years Node.js, built WebRTC pipelines.."
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,19 @@
+info:
+  name: Delete Session by Id
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: "{{host}}/session/:id"
+  params:
+    - name: id
+      value: "1234"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

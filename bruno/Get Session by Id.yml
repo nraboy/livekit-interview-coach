@@ -1,0 +1,19 @@
+info:
+  name: Get Session by Id
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{host}}/session/:id"
+  params:
+    - name: id
+      value: 98138700-b622-469c-ad89-1fa2883bd8f2
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
